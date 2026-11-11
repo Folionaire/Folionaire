@@ -18,6 +18,9 @@ The whole app is one HTML file. Open it in any browser on any device, no install
 - Risk Flags warn when a position grows past your size limit or falls past your drawdown limit
 - Allocation donut beside the value chart, portfolio and crypto movers, GICS sector performance, headlines with sentiment
 - Optional TradingView charting with every holding as a one-tap shortcut
+- Bitcoin ETF flows: daily net in dollars and in coins, the 60-session run, and which funds moved
+- Benchmark against the ASX 200, S&P 500, Bitcoin, Gold, or any three symbols you pick
+- Dividends page with income history, franked/unfranked/foreign split and top payers
 
 **Portfolio**
 - Unlimited holdings, transactions and portfolios (partner, kids, super as separate tabs with a combined view)
@@ -46,7 +49,8 @@ The whole app is one HTML file. Open it in any browser on any device, no install
 - JSON backup that restores everything, CSV export, and Plain Text Accounting ledger export for hledger and beancount
 - CSV import with column auto-detection for Sharesight, Navexa, Binance, Coinbase, CoinGecko, CoinMarketCap, Crypto.com and generic broker exports
 - Watchlists with price alerts and reminders
-- News and sentiment terminal, free out of the box via Google News, Yahoo Finance and Motley Fool AU, optional free API keys for more
+- News and sentiment terminal, free out of the box via Google News, Yahoo Finance and Motley Fool AU (pick up to four categories), optional free API keys for more
+- Trench Score and Chain Activity: a 0-100 read on crypto froth, and whether the chains you hold are being used
 - Crypto wallet scanner from a public address (BTC, ETH, SOL, BNB, POL)
 - Four themes including Terminal, light and dark
 - Privacy mode that hides every figure and blurs charts
@@ -69,7 +73,7 @@ Being straight about the gaps so nobody finds out the hard way:
 
 ## Latest release
 
-**v1.2** added the War Room, the Folionaire Ladder and budget insights, and rebuilt the dashboard around one question: open the app and know what you own, what moved, and what needs a decision. Market tape, Needs Attention, Risk Flags, allocation donut, crypto movers, sector heatmap, headlines and optional charting. Portfolio and transaction history finally total. Full changelog ships with the download.
+**v1.3** added benchmarking against the market, a rebuilt Dividends page, Bitcoin ETF flows, the Trench Score and Chain Activity, navigation for Settings and Terminal, a notification centre that separates alerts from activity, the War Room, the Folionaire Ladder and budget insights, and rebuilt the dashboard around one question: open the app and know what you own, what moved, and what needs a decision. Market tape, Needs Attention, Risk Flags, allocation donut, crypto movers, sector heatmap, headlines and optional charting. Portfolio and transaction history finally total. Full changelog ships with the download.
 
 ## Demo limits
 

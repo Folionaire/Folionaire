@@ -1,6 +1,6 @@
 Folionaire - Licence
 
-Copyright (c) 2026 FolioView. All rights reserved.
+Copyright (c) 2026 Folionaire. All rights reserved.
 
 This repository contains the free live DEMO of Folionaire, provided for
 evaluation only. The full version is available at:

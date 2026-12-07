@@ -2,7 +2,7 @@
 
 A complete portfolio tracker in a single HTML file. ASX, US stocks and crypto. No account. No subscription. No cloud. Your data never leaves your device.
 
-▶ [Try the live demo](https://folionaire.github.io/Folionaire/) &nbsp;|&nbsp; 💰 [Get the full version, A$49 once](https://folionaire.gumroad.com/l/folionaire)
+▶ [Try the live demo](https://folionaire.github.io/Folionaire/) &nbsp;|&nbsp; 💰 [Get the full version, A$79 once](https://folionaire.gumroad.com/l/folionaire)
 
 ## Why it exists
 
@@ -11,6 +11,16 @@ I was tracking ASX shares, US shares and crypto across a spreadsheet and three s
 The whole app is one HTML file. Open it in any browser on any device, no install and no login. Your holdings live in your browser's local storage and in JSON files you save yourself. The only network requests are fetching prices and optional news.
 
 ## What's in the full version
+
+**New in v1.4**
+- **Buy Next** - rank your watchlist in the order you would actually buy, with the 52-week high and low, how far below the high you are, and the return from the low to your target on each row
+- **Day movement** on the Portfolio page, sortable, with a Today / Value / open P&L strip per portfolio
+- **Paper and Nord themes**, bringing it to five
+- **Australian Market Feeds** - Stockhead, The Market Online, Small Caps and Fat Tail Daily, read straight from their own feeds
+- A full changelog inside the app, back to v1.0
+- **Auto by the clock** - Auto can follow the time of day instead of your computer's appearance setting, with the hours picked in 12 hour time
+- **The privacy eye reworked** - it now hides every page that shows your own money, including anything added later, instead of a fixed list
+- An accessibility pass: every control named for a screen reader, all five themes over the 4.5:1 contrast minimum, skip link and focus ring
 
 **Dashboard**
 - Live market tape across the top: ten markets of your choosing, or add any Yahoo symbol or CoinGecko id
@@ -59,7 +69,7 @@ The whole app is one HTML file. Open it in any browser on any device, no install
 - Optional TradingView market widgets, off by default and never fed your holdings
 - Optional Solana RPC so wallet scans are not throttled by public endpoints
 - Solana scans cover both SPL Token and Token-2022 holdings
-- Free updates for the life of v1. v2 onwards is a A$10 upgrade for existing owners
+- Free updates for life, and you are protected from any price increase. Your version never expires
 - Full source code in the file. Works offline
 
 ## What it does not do
@@ -73,7 +83,7 @@ Being straight about the gaps so nobody finds out the hard way:
 
 ## Latest release
 
-**v1.3** added benchmarking against the market, a rebuilt Dividends page, Bitcoin ETF flows, the Trench Score and Chain Activity, navigation for Settings and Terminal, a notification centre that separates alerts from activity, the War Room, the Folionaire Ladder and budget insights, and rebuilt the dashboard around one question: open the app and know what you own, what moved, and what needs a decision. Market tape, Needs Attention, Risk Flags, allocation donut, crypto movers, sector heatmap, headlines and optional charting. Portfolio and transaction history finally total. Full changelog ships with the download.
+**v1.4** added benchmarking against the market, a rebuilt Dividends page, Bitcoin ETF flows, the Trench Score and Chain Activity, navigation for Settings and Terminal, a notification centre that separates alerts from activity, the War Room, the Folionaire Ladder and budget insights, and rebuilt the dashboard around one question: open the app and know what you own, what moved, and what needs a decision. Market tape, Needs Attention, Risk Flags, allocation donut, crypto movers, sector heatmap, headlines and optional charting. Portfolio and transaction history finally total. Full changelog ships with the download.
 
 ## Demo limits
 
